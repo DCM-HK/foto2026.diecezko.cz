@@ -12,8 +12,8 @@ if [ "$#" -lt 2 ]; then
 fi
 
 # Assign command line arguments to variables, with default values if not provided
-source_folder=${1:-"../tmp/vonka"}
-destination_folder=${2:-"../foto/vonka"}
+source_folder=${1:-"../tmp/gorun"}
+destination_folder=${2:-"../foto/gorun"}
 
 # if package.json does not exist in current directory, exit
 if [ ! -f "package.json" ]; then

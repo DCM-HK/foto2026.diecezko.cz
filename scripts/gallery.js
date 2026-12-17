@@ -3,8 +3,8 @@ const path = require("path");
 const sharp = require("sharp");
 
 // Change this with each new year or event
-const author = "vonka";
-const root_url = `https://foto2026.ministranti.diecezko.cz`;
+const author = "gorun";
+const root_url = `https://foto2026.diecezko.cz`;
 
 
 const imagePath = path.resolve(__dirname, `../foto/${author}`);
